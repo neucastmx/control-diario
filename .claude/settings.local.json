@@ -1,0 +1,37 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm --version)",
+      "Bash(/usr/local/bin/node --version)",
+      "Bash(/opt/homebrew/bin/node --version)",
+      "Read(//usr/local/bin/**)",
+      "Read(//Users/danielcastrorodriguez/.nvm/versions/**)",
+      "Bash(find /usr /opt /Users/danielcastrorodriguez -name \"node\" -type f 2>/dev/null | head -5; ls /Users/danielcastrorodriguez/.volta/bin/ 2>/dev/null)",
+      "Bash(find /Users/danielcastrorodriguez/.cache/codex-runtimes -name npm -o -name npx 2>/dev/null | head -5)",
+      "Bash(export NODE_BIN=/Users/danielcastrorodriguez/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/bin)",
+      "Read(//Users/danielcastrorodriguez/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/lib/**)",
+      "Bash(find /usr/local /opt /Users -name \"npm\" -type f 2>/dev/null | grep -v \".cache/codex\" | head -10; find /usr/local /opt -name \"npx\" 2>/dev/null | head -5)",
+      "Bash(/Users/danielcastrorodriguez/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/bin/node -e 'const { execSync } = require\\('\\\\''child_process'\\\\''\\); console.log\\(process.execPath\\)')",
+      "Bash(curl -fsSL https://registry.npmjs.org/npm/-/npm-10.9.2.tgz)",
+      "Bash(xxd)",
+      "Bash(curl -s --max-time 5 https://registry.npmjs.org/npm/latest)",
+      "Read(//private/tmp/**)",
+      "Bash(curl -fsSL https://registry.npmjs.org/npm/-/npm-10.9.2.tgz -o npm.tgz)",
+      "Bash(tar xzf *)",
+      "Bash(/Users/danielcastrorodriguez/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/bin/node /tmp/package/bin/npm-cli.js --version)",
+      "Bash(ln -sf /Users/danielcastrorodriguez/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/bin/node /Users/danielcastrorodriguez/Desktop/node)",
+      "Read(//Users/danielcastrorodriguez/Desktop/**)",
+      "Bash(/Users/danielcastrorodriguez/Desktop/node /tmp/package/bin/npm-cli.js init -y)",
+      "Bash(/Users/danielcastrorodriguez/Desktop/node /tmp/package/bin/npm-cli.js install --legacy-peer-deps)",
+      "Bash(echo \"Installing in background, PID: $!\")",
+      "Bash(/Users/danielcastrorodriguez/Desktop/node /tmp/package/bin/npm-cli.js run build)",
+      "Bash(/Users/danielcastrorodriguez/Desktop/node node_modules/.bin/next build)",
+      "Bash(sudo ln -sf /Users/danielcastrorodriguez/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/bin/node /usr/local/bin/node)",
+      "Bash(ln -sf /Users/danielcastrorodriguez/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/bin/node ~/bin/node)",
+      "Read(//Users/danielcastrorodriguez/bin/**)",
+      "mcp__Claude_in_Chrome__tabs_context_mcp",
+      "Bash(mkdir -p /Users/danielcastrorodriguez/Desktop/control-diario/.claude)",
+      "mcp__Claude_Preview__preview_start"
+    ]
+  }
+}
